@@ -1,0 +1,12 @@
+/Users/apple/Documents/code/personal/lora-ticket-triage/.venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+`torch_dtype` is deprecated! Use `dtype` instead!
+trainable params: 1,081,344 || all params: 495,114,112 || trainable%: 0.2184
+epoch 0 step 20/150 loss 0.1528 (16s)
+epoch 0 step 40/150 loss 0.0104 (28s)
+epoch 0 step 60/150 loss 0.0088 (40s)
+epoch 1 step 80/150 loss 0.0066 (52s)
+epoch 1 step 100/150 loss 0.0063 (65s)
+epoch 1 step 120/150 loss 0.0033 (78s)
+epoch 1 step 140/150 loss 0.0032 (91s)
+saved LoRA adapter to adapter_qwen after 98s on mps

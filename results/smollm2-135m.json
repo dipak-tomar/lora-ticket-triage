@@ -1,0 +1,71 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "base": {
+    "n": 100,
+    "json_valid": 0.19,
+    "exact_match": 0.0,
+    "category_acc": 0.0,
+    "priority_acc": 0.0,
+    "product_acc": 0.05
+  },
+  "lora": {
+    "n": 100,
+    "json_valid": 1.0,
+    "exact_match": 0.1,
+    "category_acc": 0.32,
+    "priority_acc": 0.46,
+    "product_acc": 1.0
+  },
+  "samples": [
+    {
+      "text": "The courier says my Atlas CRM parcel was delivered but I never got it. Everything has stopped and we are losing money by the minute. Thank you!",
+      "gold": {
+        "category": "shipping",
+        "priority": "urgent",
+        "product": "Atlas CRM"
+      },
+      "base": "\n{\n  \"status\": \"failed\",\n  \"error\": \"Courier says my Atlas CRM parcel was delivered but I never got it.\",\n  \"message\": \"Courier says my Atlas CRM parcel was delivered but",
+      "lora": " {\"category\":\"account_insurance\",\"priority\":\"high\",\"product\":\"Atlas CRM\"}"
+    },
+    {
+      "text": "Is there a plan for Forge CI to offer an offline mode? Slowing me down a little, can wait a few days. Regards, Sam",
+      "gold": {
+        "category": "feature_request",
+        "priority": "medium",
+        "product": "Forge CI"
+      },
+      "base": " {\n  \"status\": \"pending\",\n  \"details\": {\n    \"category\": \"Forge CI\",\n    \"priority\": \"low\",\n    \"product\": \"Forge CI\",\n    \"description\": \"Forge CI is offline",
+      "lora": " {\"category\":\"account_access\",\"priority\":\"low\",\"product\":\"Forge CI\"}"
+    },
+    {
+      "text": "Hey, Some of my data in Pulse Analytics is missing since yesterday. Purely cosmetic, so take your time. Thank you!",
+      "gold": {
+        "category": "bug",
+        "priority": "low",
+        "product": "Pulse Analytics"
+      },
+      "base": " {\n  \"data\": {\n    \"category\": \"Products\",\n    \"priority\": \"High\",\n    \"product\": {\n      \"name\": \"Product A\",\n      \"price\": 100,\n      \"image\": \"",
+      "lora": " {\"category\":\"account_access\",\"priority\":\"low\",\"product\":\"Pulse Analytics\"}"
+    },
+    {
+      "text": "Hey, Can you explain the extra fee I paid for Relay Chat? Our release is tomorrow and this is in the way. Thank you!",
+      "gold": {
+        "category": "billing",
+        "priority": "high",
+        "product": "Relay Chat"
+      },
+      "base": "\n{\n  \"status\": \"pending\",\n  \"message\": \"Sorry, we are unable to process your request for the extra fee.\",\n  \"details\": {\n    \"category\": \"Relay Chat\",\n    \"priority\": \"High",
+      "lora": " {\"category\":\"account_access\",\"priority\":\"high\",\"product\":\"Relay Chat\"}"
+    },
+    {
+      "text": "Good morning, I wish Pulse Analytics could sync with Google Calendar. Everything has stopped and we are losing money by the minute.",
+      "gold": {
+        "category": "feature_request",
+        "priority": "urgent",
+        "product": "Pulse Analytics"
+      },
+      "base": " {\n  \"status\": \"cancelled\",\n  \"message\": \"Good morning, I wish Pulse Analytics could sync with Google Calendar. Everything has stopped and we are losing money by the minute. Thank you for your patience and understanding.\"\n",
+      "lora": " {\"category\":\"account_access\",\"priority\":\"high\",\"product\":\"Pulse Analytics\"}"
+    }
+  ]
+}
